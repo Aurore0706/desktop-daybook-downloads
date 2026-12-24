@@ -8,7 +8,7 @@
 
 适用于 Windows x64。打开下载链接即可获取安装包，无需 GitHub 账号。已有版本直接运行新版安装包覆盖升级，沿用原日程与设置。
 
-0.5.6 新增 8 个可自由组合的色块，另有节日限定惊喜配色。[查看本次更新](https://github.com/Aurore0706/desktop-daybook-downloads/releases/tag/v0.5.6)。
+0.5.6 新增 8 个可自由组合的色块，[多选]配色任意搭配专属颜色，另有节日限定惊喜配色。[查看本次更新](https://github.com/Aurore0706/desktop-daybook-downloads/releases/tag/v0.5.6)。
 
 ## 快速开始
 
